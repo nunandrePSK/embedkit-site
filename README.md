@@ -1,3 +1,3 @@
-Landing page for https://embedkit.dev (static, deployed with Cloudflare Pages).
+Landing page for https://embedkit.dev (static assets on Cloudflare Workers, see wrangler.jsonc).
 
-Waitlist: Tally popup. Replace TALLY_FORM_ID in index.html with the form id.
+Site files live in public/. Waitlist: Tally popup, replace TALLY_FORM_ID in public/index.html with the form id.
